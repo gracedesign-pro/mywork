@@ -1310,6 +1310,23 @@ body,
   transform: scale(1.08);
 }
 
+/* 灵犀 AI 封面使用简洁的产品界面版本：不叠加暗色蒙版、柔光或缩放。 */
+.personal-work-cover.lingxi-ai-cover {
+  background: #eef4ff;
+}
+
+.personal-work-cover.lingxi-ai-cover::after {
+  display: none;
+}
+
+.personal-work-cover.lingxi-ai-cover > img,
+.personal-work-card:hover .personal-work-cover.lingxi-ai-cover > img,
+.personal-work-card:focus-visible .personal-work-cover.lingxi-ai-cover > img {
+  filter: none;
+  transform: none;
+  object-fit: cover;
+}
+
 .personal-work-cover .work-cover-copy {
   z-index: 2;
 }
