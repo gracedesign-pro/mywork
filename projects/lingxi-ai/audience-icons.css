@@ -1,0 +1,56 @@
+#s5 .quote-card {
+  position: relative;
+  overflow: hidden;
+}
+
+#s5 .persona-heading {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+#s5 .persona-heading .num {
+  display: block;
+}
+
+#s5 .persona-heading h3 {
+  margin: 7px 0 0;
+}
+
+#s5 .persona-icon {
+  display: grid;
+  place-items: center;
+  flex: 0 0 46px;
+  width: 46px;
+  height: 46px;
+  border: 1px solid #d3e2ff;
+  border-radius: 14px;
+  color: #2873f6;
+  background: linear-gradient(145deg, #ffffff, #e8f1ff);
+  box-shadow: 0 9px 20px rgba(45, 105, 222, .10);
+}
+
+#s5 .persona-icon svg {
+  width: 24px;
+  height: 24px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+#s5 .persona-icon.creative {
+  color: #7965f7;
+  background: linear-gradient(145deg, #fff, #f0edff);
+}
+
+#s5 .persona-icon.service {
+  color: #2b93d5;
+  background: linear-gradient(145deg, #fff, #eaf8ff);
+}
+
+@media (max-width: 760px) {
+  #s5 .persona-icon { flex-basis: 42px; width: 42px; height: 42px; }
+}
