@@ -30,10 +30,6 @@
   object-fit: cover;
 }
 
-.comparison-view.after > img {
-  position: absolute;
-}
-
 .comparison-view > span {
   position: absolute;
   z-index: 2;
