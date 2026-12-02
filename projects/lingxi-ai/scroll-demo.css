@@ -91,17 +91,13 @@
 
 /* 原始交互示意：直接保留设计说明图，不再用抽象符号重画。 */
 #s12 .scroll-reference-card {
-  position: absolute;
-  z-index: 2;
-  right: 28px;
-  bottom: 45px;
-  width: min(46%, 360px);
-  margin: 0;
-  padding: 7px;
+  width: min(100%, 235px);
+  margin: 17px 0 14px;
+  padding: 6px;
   border: 1px solid #c9dbfa;
-  border-radius: 12px;
+  border-radius: 10px;
   background: rgba(255, 255, 255, .97);
-  box-shadow: 0 12px 30px rgba(46, 89, 159, .16);
+  box-shadow: 0 8px 20px rgba(46, 89, 159, .10);
 }
 
 #s12 .scroll-reference-card img {
@@ -120,11 +116,7 @@
 
 @media (max-width: 760px) {
   #s12 .legal-workspace-frame { padding: 13px; }
-  #s12 .scroll-reference-card {
-    right: 20px;
-    bottom: 38px;
-    width: min(58%, 280px);
-  }
+  #s12 .scroll-reference-card { width: min(100%, 230px); }
   #s12 .sync-demo-row { grid-template-columns: 1fr 26px 1fr; }
   #s12 .sync-caption { grid-column: 1 / -1; }
 }
