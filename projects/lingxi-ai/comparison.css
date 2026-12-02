@@ -1,0 +1,59 @@
+.comparison-preview {
+  padding: 10px;
+}
+
+.comparison-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.comparison-view {
+  position: relative;
+  display: block;
+  width: 100%;
+  aspect-ratio: 1.3 / 1;
+  overflow: hidden;
+  padding: 0;
+  border: 1px solid #d9e6fb;
+  border-radius: 11px;
+  background: #f6f9ff;
+  cursor: zoom-in;
+}
+
+.comparison-view > img {
+  position: static;
+  display: block;
+  width: 100%;
+  height: 100%;
+  max-width: 100%;
+  object-fit: cover;
+}
+
+.comparison-view.after > img {
+  position: absolute;
+}
+
+.comparison-view > span {
+  position: absolute;
+  z-index: 2;
+  top: 9px;
+  left: 9px;
+  padding: 4px 8px;
+  border-radius: 99px;
+  background: rgba(15, 42, 94, .72);
+  color: #fff;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: .5px;
+  box-shadow: 0 3px 10px rgba(15, 42, 94, .18);
+}
+
+.comparison-view.after > span {
+  background: #1b6dfa;
+}
+
+@media (max-width: 760px) {
+  .comparison-grid { gap: 9px; }
+  .comparison-view > span { top: 7px; left: 7px; }
+}
