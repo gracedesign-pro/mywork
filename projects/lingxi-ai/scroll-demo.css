@@ -88,6 +88,31 @@
   margin-top: 10px;
 }
 
+/* 原始交互示意：直接保留设计说明图，不再用抽象符号重画。 */
+#s12 .scroll-reference-card {
+  width: min(88%, 540px);
+  margin: 14px auto 0;
+  padding: 9px;
+  border: 1px solid #dce8fa;
+  border-radius: 13px;
+  background: #fff;
+  box-shadow: 0 10px 28px rgba(56, 99, 174, .08);
+}
+
+#s12 .scroll-reference-card img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+
+#s12 .scroll-reference-card figcaption {
+  margin: 7px 4px 1px;
+  color: #5f7394;
+  font-size: 11px;
+  line-height: 1.5;
+}
+
 @media (max-width: 760px) {
   #s12 .legal-workspace-frame { padding: 13px; }
   #s12 .sync-demo-row { grid-template-columns: 1fr 26px 1fr; }
