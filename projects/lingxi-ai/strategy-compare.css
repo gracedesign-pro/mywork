@@ -1,0 +1,98 @@
+#s9 .section-head { margin-bottom: 26px; }
+
+#s9 .strategy-compare {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+}
+
+#s9 .comparison-panel {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  padding: 22px;
+  border: 1px solid #e1e9f6;
+  border-radius: 22px;
+  background: rgba(255, 255, 255, .7);
+  box-shadow: none;
+}
+
+#s9 .comparison-panel-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 14px;
+}
+
+#s9 .comparison-panel-head span {
+  color: var(--blue);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1.8px;
+}
+
+#s9 .comparison-panel-head b {
+  padding: 5px 9px;
+  border-radius: 999px;
+  color: #66718a;
+  background: #eef3fb;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+#s9 .comparison-image {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1.45 / 1;
+  overflow: hidden;
+  border: 1px solid #edf2fa;
+  border-radius: 12px;
+  background: #f7f9fd;
+}
+
+#s9 .comparison-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+#s9 .comparison-problems {
+  display: grid;
+  gap: 9px;
+  margin: 17px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+#s9 .comparison-problems li {
+  display: grid;
+  grid-template-columns: 23px minmax(0, 1fr);
+  gap: 8px;
+  align-items: start;
+  color: #5e6e8c;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+#s9 .comparison-problems li::before {
+  content: '•';
+  display: grid;
+  place-items: center;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  color: #2875f5;
+  background: #edf4ff;
+  font-size: 15px;
+  line-height: 1;
+}
+
+#s9 .comparison-problems strong { color: var(--ink); }
+
+@media (max-width: 760px) {
+  #s9 .strategy-compare { grid-template-columns: 1fr; }
+  #s9 .comparison-panel { padding: 18px; }
+}
